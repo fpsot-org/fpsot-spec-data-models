@@ -105,5 +105,5 @@ It removes `sh:closed true` from the SHACL shape of `Extensions`, so that the sh
 |===
 |Version |Date |Change
 |0.1.0 |2026-11-07 |First version.
-|0.1.2 |Unreleased |The copy of the data types model comes from release v0.2.0.
+|0.1.2 |2026-12-16 |The copy of the data types model comes from release v0.2.0.
 |===
