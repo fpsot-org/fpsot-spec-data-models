@@ -25,7 +25,7 @@ Ces champs disent au lectorat et aux outils ce qu’est le schéma, à qui il ap
 Il NE DOIT PAS définir son propre type pour une forme que fixent les types de données, comme un intervalle.
 Quand un outil ne peut pas obtenir l’import, le dépôt PEUT garder une copie de ce modèle, sans changement.
 Un commentaire DOIT alors nommer la version de la copie.
-Le modèle Party importe une telle copie, tirée de la version v0.1.1 des types de données.
+Le modèle Party importe une telle copie, tirée de la version v0.2.0 des types de données.
 Chaque modèle de {abbr-fpsot} écrit alors la même forme {abbr-json-first} pour la même sorte de valeur.
 
 [[DMO-013]]
@@ -105,4 +105,5 @@ Il retire `sh:closed true` de la forme SHACL d’`Extensions`, pour que la forme
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-07 |Première version.
+|0.1.2 |Non publiée |La copie du modèle des types de données vient de la version v0.2.0.
 |===

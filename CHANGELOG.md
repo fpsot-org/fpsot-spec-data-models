@@ -6,6 +6,12 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+### Changed
+
+- The Party model imports release v0.2.0 of the data types model, whose copy replaces `model/imports/data-types.yaml` unchanged.
+- The Party model no longer defines its own `LanguageTag` type and uses the one of the data types model, which has the same pattern (DAT-090, DAT-096).
+- The generated OWL file names the type `dat:LanguageTag` instead of `party:LanguageTag`. The other generated files do not change.
+
 ## [0.1.1] - 2026-11-18
 
 ### Changed
@@ -33,5 +39,6 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - Comparison data for thirteen topics, with Canada and Québec rows.
 - How-to guide that builds a small Party example.
 
-[Unreleased]: https://github.com/fpsot-org/fpsot-spec-data-models/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/fpsot-org/fpsot-spec-data-models/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/fpsot-org/fpsot-spec-data-models/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/fpsot-org/fpsot-spec-data-models/releases/tag/v0.1.0

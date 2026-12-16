@@ -25,7 +25,7 @@ These fields tell a reader and a tool what the schema is, who owns it and which 
 It MUST NOT define its own type for a form that the data types specification sets, such as an interval.
 When a tool cannot fetch the import, the repository MAY keep a copy of that model, with no change.
 A comment MUST then name the release of the copy.
-The Party model imports such a copy, from release v0.1.1 of the data types specification.
+The Party model imports such a copy, from release v0.2.0 of the data types specification.
 Every {abbr-fpsot} model then writes the same {abbr-json-first} form for the same kind of value.
 
 [[DMO-013]]
@@ -105,4 +105,5 @@ It removes `sh:closed true` from the SHACL shape of `Extensions`, so that the sh
 |===
 |Version |Date |Change
 |0.1.0 |2026-11-07 |First version.
+|0.1.2 |Unreleased |The copy of the data types model comes from release v0.2.0.
 |===
