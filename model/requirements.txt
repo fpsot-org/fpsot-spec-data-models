@@ -2,9 +2,11 @@
 # Exact releases of the tools that generate and check the Party model (DMO-016).
 # test-model.sh fails when the installed linkml or linkml-runtime differs.
 # Install with: pip install -r model/requirements.txt
+# The releases match the hash-pinned lock of the action setup-example-tools of
+# fpsot-org/GitHub-Actions, which the model job of the continuous integration uses.
 linkml==1.12.1
 linkml-runtime==1.12.1
 rdflib==7.6.0
-SQLAlchemy==2.1.6
+SQLAlchemy==2.1.10
 pyshacl==0.40.2
 jsonschema==4.26.0

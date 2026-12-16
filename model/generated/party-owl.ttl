@@ -33,7 +33,7 @@ dat:start a owl:DatatypeProperty ;
 	skos:inScheme <https://fpsot.org/model/data-types> .
 <https://fpsot.org/model/party.owl.ttl> dcterms:license "Community-Spec-1.0" ;
 	dcterms:title "FPSOT Party model" ;
-	pav:version "0.1.0" ;
+	pav:version "0.1.2" ;
 	a owl:Ontology ;
 	rdfs:label "party" ;
 	skos:definition "LinkML model of the Party subject area of the FPSOT data models specification: parties, persons, organizations, party roles, party relationships, contact mechanisms, identifications and classifications. It follows the party patterns of the universal data models, as Apache OFBiz implements them, adapted to the FPSOT naming, data types, vocabularies and internationalization specifications. Each element cites its requirement IDs. The model says nothing about storage (DMO-003)." .

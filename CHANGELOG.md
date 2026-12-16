@@ -11,6 +11,8 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - The Party model imports release v0.2.0 of the data types model, whose copy replaces `model/imports/data-types.yaml` unchanged.
 - The Party model no longer defines its own `LanguageTag` type and uses the one of the data types model, which has the same pattern (DAT-090, DAT-096).
 - The generated OWL file names the type `dat:LanguageTag` instead of `party:LanguageTag`. The other generated files do not change.
+- The schema holds the version 0.1.2 of this release in its `version` slot, as DMO-060 asks; it held 0.1.0 since the first release. The generated JSON Schema and OWL files carry the new number.
+- The `model` job of the continuous integration installs its tools from the hash-pinned lock of the action `setup-example-tools` of `fpsot-org/GitHub-Actions`. `model/requirements.txt` names the same releases, with SQLAlchemy 2.1.10 instead of 2.1.6; the generated files do not change.
 
 ## [0.1.1] - 2026-11-18
 
